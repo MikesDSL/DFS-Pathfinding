@@ -1,0 +1,56 @@
+﻿  AiSnake.cpp
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(37,54): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(37,48): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(37,44): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(37,32): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(44,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(43,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(53,58): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(53,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(53,48): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(53,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(55,59): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(55,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(55,49): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(55,37): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(66,41): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\Node.h(65,41): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'AiSnake.cpp')
+  
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\AiSnake.cpp(32,20): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\AiSnake.cpp(37,42): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\AiSnake.cpp(38,46): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\AiSnake.cpp(51,11): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\AiSnake.cpp(54,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Miks\Desktop\HUH\Pathfindiing\Pathfindiing\AiSnake.cpp(62,24): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Pathfindiing.vcxproj -> C:\Users\Miks\Desktop\HUH\Pathfindiing\x64\Debug\Pathfindiing.exe
